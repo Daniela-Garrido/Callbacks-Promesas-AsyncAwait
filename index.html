@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Document</title>
+</head>
+<body>
+
+    <main>
+          <h1>Información de Usuario</h1>
+    
+    <div class="container">
+        <div class="card">
+            <h2>Uso de Callbacks</h2>
+            <p>Después de 2 segundos, se ejecuta el callback para mostrar nombre y correo.</p>
+            <button id="callbackBtn">Obtener Usuario (Callback)</button>
+            <div id="callbackResult" class="result">Resultado aparecerá aquí...</div>
+        </div>
+        
+        <div class="card">
+            <h2>Uso de Promesas</h2>
+            <p>La promesa se resuelve después de 2 segundos, mostrando nombre y ciudad.</p>
+            <button id="promiseBtn">Obtener Usuario (Promesa)</button>
+            <div id="promiseResult" class="result">Resultado aparecerá aquí...</div>
+        </div>
+        
+        <div class="card">
+            <h2>Uso de Async/Await</h2>
+            <p>La función async espera 2 segundos y muestra todos los datos del usuario.</p>
+            <button id="asyncBtn">Obtener Usuario (Async/Await)</button>
+            <div id="asyncResult" class="result">Resultado aparecerá aquí...</div>
+        </div>
+    </div>
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
